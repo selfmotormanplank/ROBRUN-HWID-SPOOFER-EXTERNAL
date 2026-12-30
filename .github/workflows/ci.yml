@@ -1,0 +1,197 @@
+# Save as .github/workflows/ci.yml
+name: WHIFFWARE
+run-name: Refresh WHIFFWARE for ROB RUN
+
+on:
+  push:
+    paths:
+      - .github/workflows/ci.yml
+  workflow_dispatch:
+  schedule:
+    - cron: '17 */6 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: whiffware-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  # The button opens the official store page. No installer is hosted here.
+  DOWNLOAD_URL: 'https://store.steampowered.com/app/4262460/ROB_RUN/'
+
+jobs:
+  readme:
+    name: Publish the heist edition
+    if: github.ref_type == 'branch' && (github.event_name != 'push' || github.ref_name == github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out the branch
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.ref }}
+
+      - name: Render artwork and README
+        shell: python3 {0}
+        run: |
+          import os
+          from datetime import datetime, timezone
+          from html import escape
+          from pathlib import Path
+
+          today = datetime.now(timezone.utc).date()
+          url = escape(os.environ["DOWNLOAD_URL"], quote=True)
+          assets = Path(".github/whiffware")
+          assets.mkdir(parents=True, exist_ok=True)
+
+          # Both graphics live in the repository. No external image services.
+          cover = """\
+          <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="336" viewBox="0 0 1200 336">
+            <title>WHIFFWARE for ROB RUN — Perfect aim. Wrong target.</title>
+            <defs>
+              <pattern id="dots" width="13" height="13" patternUnits="userSpaceOnUse">
+                <circle cx="3" cy="3" r="1.7" fill="#11121a"/>
+              </pattern>
+              <path id="w" d="M0 0H27L31 62 46 0H68L83 62 87 0H114L101 100H72L57 45 42 100H13Z"/>
+              <path id="f" d="M0 0H62V22H26V41H57V62H26V100H0Z"/>
+              <path id="boo" d="M-111 3C-109-72-70-118 0-118 68-118 111-70 111-4Q110 45 142 66C167 83 137 113 91 94Q78 146 19 111Q-18 151-55 107C-110 130-142 104-121 70Q-110 47-111 3Z"/>
+              <clipPath id="cut"><use href="#boo"/></clipPath>
+              <clipPath id="canvas"><rect width="1200" height="336" rx="20"/></clipPath>
+            </defs>
+            <g clip-path="url(#canvas)" fill="#101118">
+              <rect width="1200" height="336"/>
+              <path fill="#1b1d24" d="M826 0H950L840 336H716ZM788 0H802L692 336H678Z"/>
+              <path fill="#c0ff39" d="M881 0H1200V336H771ZM846 0H863L753 336H736Z"/>
+              <path fill="url(#dots)" opacity=".29" d="M1096 0H1200V336H975ZM873 26L791 276 998 26Z"/>
+              <path d="M1002-14L841 370M957-14L796 370M1172 0L1062 336" stroke="#101118" stroke-width="3" opacity=".23"/>
+              <g transform="translate(58 53)" fill="#c0ff39">
+                <path d="M9 0H21L12 23H0ZM27 0H39L30 23H18ZM45 0H57L48 23H36Z"/>
+                <text x="74" y="22" font-family="Arial,Helvetica,sans-serif" font-size="31" font-weight="900" letter-spacing="2">ROB RUN</text>
+                <path d="M277-3L267 26" stroke="#595b6a" stroke-width="3"/>
+                <text x="299" y="19" fill="#d4d6e1" font-family="Consolas,monospace" font-size="21" font-weight="bold" letter-spacing="4">HEIST EDITION</text>
+              </g>
+              <g transform="translate(65 116) skewX(-11) scale(.96 1)" fill="#f8f8ff">
+                <use href="#w"/>
+                <path d="M121 0H147V38H169V0H195V100H169V61H147V100H121ZM203 0H229V100H203Z"/>
+                <use href="#f" x="237"/><use href="#f" x="305"/>
+                <g fill="#c0ff39" transform="translate(6 0)">
+                  <use href="#w" x="376"/>
+                  <path fill-rule="evenodd" d="M507 0H543L568 100H541L538 83H512L508 100H482ZM525 23L516 62H534Z"/>
+                  <path fill-rule="evenodd" d="M574 0H631L647 16V52L634 65 651 100H622L608 69H600V100H574ZM600 22V48H621V22Z"/>
+                  <path d="M657 0H721V22H683V39H716V60H683V78H721V100H657Z"/>
+                </g>
+              </g>
+              <text x="56" y="281" fill="#f8f8ff" font-family="Arial,Helvetica,sans-serif" font-size="31" font-weight="bold">Perfect aim. <tspan fill="#a9aabc">Wrong target.</tspan></text>
+              <g transform="translate(1020 164) rotate(10)" stroke="#101118" stroke-linejoin="round">
+                <use href="#boo" transform="translate(7 12)" stroke-width="17"/>
+                <use href="#boo" fill="#fafaff" stroke-width="15"/>
+                <g clip-path="url(#cut)" stroke="none">
+                  <path fill="#b5afff" d="M-145 78Q-75 100-72 39Q-64 115-9 78Q19 58 42 59Q103 59 81-100L165-20V154H-145Z"/>
+                  <path fill="#8881ec" d="M56 115Q69 84 49 77Q101 81 99 17Q117 80 166 69V134H56Z"/>
+                </g>
+                <use href="#boo" fill="none" stroke-width="12"/>
+                <path d="M-102-57Q-74-86-24-79Q30-95 91-75L109-45 98-27 73-38Q66-9 40-12Q14-13-6-29Q-16-37-27-26Q-48-3-76-7Q-102-11-102-57Z"/>
+                <path d="M-78-58L-49-29M-78-29L-49-58M12-66L42-36M12-36L42-66" fill="none" stroke="#c0ff39" stroke-width="13" stroke-linecap="round"/>
+                <path d="M-71 6Q-11 23 48-6Q37 60-10 60Q-50 60-71 6Z" stroke-width="7"/>
+                <path d="M-20 36Q1 20 23 25L30 47C36 77-3 85-11 61Z" fill="#ff5472" stroke-width="7"/>
+                <path d="M3 32L9 48" stroke-width="5" stroke-linecap="round"/>
+              </g>
+              <path d="M908 39L920 66 906 70ZM870 60L905 76 897 87ZM1170 96L1187 67 1163 85ZM1161 115L1191 107 1168 100Z"/>
+              <g transform="translate(851 238)" fill="none" stroke="#101118" stroke-width="18">
+                <circle r="49"/><circle r="2"/>
+                <path d="M-77 0H-23M77 0H23M0-77V-23M0 77V23"/>
+                <g stroke="#ff5472" stroke-width="9">
+                  <circle r="49"/><path d="M-77 0H-23M77 0H23M0-77V-23M0 77V23"/>
+                  <circle r="3" fill="#ff5472"/>
+                </g>
+              </g>
+            </g>
+          </svg>
+          """
+          button = """\
+          <svg xmlns="http://www.w3.org/2000/svg" width="580" height="112" viewBox="0 0 580 112">
+            <title>Download loader — ROB RUN on Steam</title>
+            <rect x="2" y="2" width="576" height="108" rx="18" fill="#c0ff39" stroke="#101118" stroke-width="4"/>
+            <path d="M108 2H126L92 110H74Z" fill="#101118" opacity=".08"/>
+            <path d="M17 2H114L80 110H17Q2 110 2 95V17Q2 2 17 2Z" fill="#101118"/>
+            <path d="M49 31V62M35 49L49 63 63 49M29 69V79H69V69" fill="none" stroke="#c0ff39" stroke-width="7" stroke-linejoin="round"/>
+            <text x="339" y="68" font-family="Arial,Helvetica,sans-serif" text-anchor="middle" font-size="34" font-weight="900" letter-spacing="1" fill="#101118">DOWNLOAD LOADER</text>
+          </svg>
+          """
+
+          # Rotate the joke once a day. Repeated runs produce the same files.
+          notes = (
+              "Fixed a bug where the getaway driver waited for the crew.",
+              "Loot ESP now highlights the exact spot where your cash used to be.",
+              "Reduced police response time by starting the heist at the station.",
+              "The getaway van now fits four players, or one player and his ego.",
+              "Fixed a rare issue where the entire crew agreed on a plan.",
+              "Added a second escape route. Both routes lead to jail.",
+              "The tutorial now covers splitting the loot. Nobody has finished it.",
+          )
+          patch = notes[today.toordinal() % len(notes)]
+          start = "<!-- whiffware:start -->"
+          end = "<!-- whiffware:end -->"
+          block = f"""\
+          {start}
+          <p align="center">
+            <img src="./{assets.as_posix()}/cover.svg" width="100%" alt="WHIFFWARE for ROB RUN — Heist Edition. Perfect aim. Wrong target.">
+          </p>
+
+          <p align="center">
+            <a href="{url}"><img src="./{assets.as_posix()}/download.svg" width="290" alt="Download loader — ROB RUN on Steam"></a>
+            <br>
+            <sub>Win64 &nbsp;·&nbsp; <b>HWID Spoofer built into the loader</b> &nbsp;·&nbsp; 0&nbsp;KB</sub>
+          </p>
+
+          ## Heist kit
+
+          | Module | What it does |
+          | :--- | :--- |
+          | **Aimbot** | Locks onto the gap between two cops. |
+          | **Loot ESP** | Highlights the teammate who took your cut. |
+          | **Safe Cracker** | Tries `0000`, then `1234`, then asks in global chat. |
+          | **Getaway GPS** | Finds the fastest route to the nearest police station. |
+          | **HWID Spoofer** | Your PC now identifies as a getaway van. |
+
+          > **Patch notes** &nbsp; · &nbsp; {today:%d %b %Y}<br>
+          > {patch}
+
+          <details>
+          <summary><b>Where’s my download?</b></summary>
+
+          You just got robbed of three seconds. That was the whole heist.
+
+          WHIFFWARE is a joke. The button opens ROB RUN on Steam.
+          </details>
+          {end}"""
+
+          # Keep any handwritten content outside the managed section intact.
+          readme = Path("README.md")
+          old = readme.read_bytes().decode("utf-8") if readme.exists() else ""
+          if start not in old and end not in old:
+              new = block + ("\n\n" + old if old else "\n")
+          elif old.count(start) == old.count(end) == 1 and old.index(start) < old.index(end):
+              new = old.split(start, 1)[0] + block + old.split(end, 1)[1]
+          else:
+              raise SystemExit("Check the WHIFFWARE markers in README.md before running again.")
+
+          (assets / "cover.svg").write_text(cover, encoding="utf-8", newline="\n")
+          (assets / "download.svg").write_text(button, encoding="utf-8", newline="\n")
+          readme.write_text(new, encoding="utf-8", newline="\n")
+
+      - name: Commit only changed files
+        shell: bash
+        run: |
+          set -euo pipefail
+          git add -- README.md .github/whiffware/cover.svg .github/whiffware/download.svg
+          if git diff --cached --quiet; then
+            echo "WHIFFWARE is already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "docs: refresh WHIFFWARE for ROB RUN"
+          git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
