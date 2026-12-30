@@ -11,10 +11,6 @@
 </p>
 
 <p align="center">
-  <sub>Steam App ID 4262460</sub>
-</p>
-
-<p align="center">
   <strong>Device Name • Hardware ID • Profile Preview • Session Status</strong>
 </p>
 
