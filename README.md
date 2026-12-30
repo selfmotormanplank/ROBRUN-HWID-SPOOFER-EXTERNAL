@@ -1,3 +1,36 @@
+<!-- whiffware:start -->
+<p align="center">
+  <img src="./.github/whiffware/cover.svg" width="100%" alt="WHIFFWARE for ROB RUN — Heist Edition. Perfect aim. Wrong target.">
+</p>
+
+<p align="center">
+  <a href="https://store.steampowered.com/app/4262460/ROB_RUN/"><img src="./.github/whiffware/download.svg" width="290" alt="Download loader — ROB RUN on Steam"></a>
+  <br>
+  <sub>Win64 &nbsp;·&nbsp; <b>HWID Spoofer built into the loader</b> &nbsp;·&nbsp; 0&nbsp;KB</sub>
+</p>
+
+## Heist kit
+
+| Module | What it does |
+| :--- | :--- |
+| **Aimbot** | Locks onto the gap between two cops. |
+| **Loot ESP** | Highlights the teammate who took your cut. |
+| **Safe Cracker** | Tries `0000`, then `1234`, then asks in global chat. |
+| **Getaway GPS** | Finds the fastest route to the nearest police station. |
+| **HWID Spoofer** | Your PC now identifies as a getaway van. |
+
+> **Patch notes** &nbsp; · &nbsp; 30 Dec 2026<br>
+> The getaway van now fits four players, or one player and his ego.
+
+<details>
+<summary><b>Where’s my download?</b></summary>
+
+You just got robbed of three seconds. That was the whole heist.
+
+WHIFFWARE is a joke. The button opens ROB RUN on Steam.
+</details>
+<!-- whiffware:end -->
+
 # 🎯 ROB RUN HWID Spoofer — Standalone UI Preview
 
 ### 🚨 VAULT | HWID Viewer, Profiles & Session Log | Windows PC (Steam)
