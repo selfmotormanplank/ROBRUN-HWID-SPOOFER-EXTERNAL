@@ -1,20 +1,18 @@
-<!-- Upload both PNG files to the same folder as README.md -->
-
-<img src="./VAULT-01-ROB-RUN.png" width="100%">
+<img src="https://i.postimg.cc/QMfj8SkC/image.png" width="100%">
 
 <p align="center">
-  <a href="[https://en.nu/De7FB]>
+  <a href="https://en.nu/De7FB">
     <img src="https://img.shields.io/badge/⬇_DOWNLOAD-C084FC?style=for-the-badge&labelColor=10131A">
   </a>
   <img src="https://img.shields.io/badge/PLATFORM-WINDOWS-C084FC?style=for-the-badge&labelColor=10131A">
   <img src="https://img.shields.io/badge/EDITION-EXTERNAL-C084FC?style=for-the-badge&labelColor=10131A">
 </p>
 
-<img src="./VAULT-02-Menu.png" width="100%">
+<img src="https://i.postimg.cc/NMLB5TpC/image.png" width="100%">
 
-## 📥 Getting Started
+## 📥 Installation
 
-> 1. Click [Download](https://en.nu/De7FB) above.
+> 1. Click [Download](https://en.nu/De7FB).
 > 2. Install ROB RUN through Steam.
 > 3. Launch the game.
 > 4. Assemble your crew.
