@@ -1,6 +1,6 @@
-# 🎯 ROB RUN HWID Spoofer — VAULT Heist Edition
+# 🎯 ROB RUN HWID Spoofer — Standalone UI Preview
 
-### 🚨 HWID Spoofer UI | Device Profiles & Session Status | Windows PC (Steam)
+### 🚨 VAULT | HWID Viewer, Profiles & Session Log | Windows PC (Steam)
 
 <p align="center">
   <strong>🎯 ROB RUN HWID SPOOFER 🎯</strong>
@@ -14,35 +14,35 @@
   <strong>Device Name • Hardware ID • Profile Preview • Session Status</strong>
 </p>
 
-## 🔥 Overview
+🔥 Overview
 
-VAULT is a fan-made HWID spoofer interface concept for ROB RUN on Windows. The Heist Edition follows one fictional session from the crew's hideout to the getaway. Each profile shows a device name, a sample hardware ID and a status label that tells you which version you're looking at.
+VAULT is a standalone HWID spoofer UI concept for ROB RUN on Windows. The layout splits the panel into three modules. The viewer lists hardware IDs by device, the comparison view puts two profiles side by side, and the session log records the order in which those profiles appear.
 
-The device name is the part the crew recognizes. The hardware ID is the code paired with it. In the original profile, DESKTOP-01 belongs to the computer back at the hideout. In the preview, the name changes to GETAWAY-VAN, a nod to the vehicle waiting outside the jewelry store.
+The reason for separate status flags is simple. Two profiles can differ on one device and still match on every other one. Twelve seconds into the sample session, the system ID changes while the drive ID stays the same. A single status light for the whole profile would hide that distinction.
 
-Both profiles stay visible below so you can compare the names and IDs without switching screens. The examples use fictional data and never read or change anything on your PC. The green Download Now button opens the official ROB RUN page on Steam, where you can install the game for free.
+The trade-off is screen space. Two full-length hardware IDs can push the status flag off the right edge of a narrow panel. VAULT uses short sample IDs to keep each pair on one line. This static preview has no access to your hardware. Download Now opens ROB RUN on Steam.
 
 ## 🎯 Modules
 
-- 🎯 **Device Profile** — Pairs each machine's name with its session status so you can distinguish the starting profile from the getaway preview.
-- ⚙️ **Hardware ID** — A short sample code identifies each profile independently of its display name.
+- 🎯 **HWID Viewer** — Lists the system and drive identifiers in a fixed order so each device occupies the same row in both profiles.
+- ⚙️ **Profile Comparison** — Shows the original value first, the alternate value second and the result at the end of each row.
 
-## 💰 Heist Profiles
+## 💾 Hardware Profiles
 
-- 💰 **Original Profile** — DESKTOP-01 carries the sample ID DEMO-0001 while the crew plans the heist.
-- 🚗 **Getaway Profile** — GETAWAY-VAN carries the preview ID VAULT-0042 for the escape.
+- 🖥️ **System ID** — SYS-28A4 → SYS-28F4 · Changed
+- 💽 **Drive ID** — DRV-61B9 → DRV-61B9 · Unchanged
 
-## ⏱️ Session Status
+## ⏱️ Session Log
 
-- ⏱️ **Standby** — Marks the original desktop entry as the starting point for the session.
-- 🧩 **Preview** — Shows the alternate name and ID while keeping the original pair in view.
+- ⏱️ **00:00 · Profile A** — The original system and drive IDs serve as the baseline for this session.
+- 🧩 **00:12 · Profile B** — The second profile appears alongside the first, with one change across two devices.
 
 ## 🧩 Compatibility & Information
 
-- **Game** — ROB RUN by Kefir, available on Steam
-- **Design target** — Windows 10 / 11, x64
-- **Category** — HWID spoofer interface concept
-- **Release status** — Static preview, no executable or driver
-- **Developer affiliation** — Independent fan project, unaffiliated with Kefir
+- **Related game** — ROB RUN (Kefir, Steam)
+- **Target platform** — Windows 10 / 11, x64
+- **Category** — Standalone HWID spoofer UI concept
+- **Release status** — Static mockup with sample data. No executable or driver.
+- **Developer affiliation** — Independent project, unaffiliated with Kefir
 
-VAULT Heist Edition | ROB RUN HWID Spoofer UI | Hardware ID Preview | Original and Getaway Profiles | Session Status | Windows 10 and 11 | ROB RUN on Steam
+ROB RUN HWID Spoofer | VAULT Heist Edition | Hardware ID Viewer | Device Profile Comparison | Session Log | Windows 10 and Windows 11 | ROB RUN on Steam
