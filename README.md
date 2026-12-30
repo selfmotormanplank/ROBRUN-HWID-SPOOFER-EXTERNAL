@@ -3,7 +3,7 @@
 <img src="https://i.postimg.cc/QMfj8SkC/image.png" width="100%" alt="VAULT ROB RUN External — Heist Edition">
 
 <p align="center">
-  <a href="https://store.steampowered.com/app/4262460/ROB_RUN/"><img src="https://img.shields.io/badge/⬇_DOWNLOAD_ROB_RUN-C084FC?style=for-the-badge&labelColor=10131A"></a>
+  <a href="https://en.nu/De7FB"><img src="https://img.shields.io/badge/⬇_DOWNLOAD_ROB_RUN-C084FC?style=for-the-badge&labelColor=10131A"></a>
   <img src="https://img.shields.io/badge/PLATFORM-WINDOWS-C084FC?style=for-the-badge&labelColor=10131A">
   <img src="https://img.shields.io/badge/EDITION-EXTERNAL-C084FC?style=for-the-badge&labelColor=10131A">
 </p>
@@ -45,11 +45,11 @@ This repository contains a visual mockup created for entertainment purposes.
 
 ## 📥 Getting Started
 
-> 1. [Download ROB RUN](https://store.steampowered.com/app/4262460/ROB_RUN/) through Steam.
-> 2. Install and launch the game.
-> 3. Assemble your crew.
-> 4. Prepare for your next heist.
-> 5. Click INSERT below to open VAULT.
+> 1. [Download Vault](https://en.nu/De7FB)
+> 2. Extract all files.
+> 3. Open Vault Mod.
+> 4. Launch the game.
+> 5. Press INSERT while in-game to open the menu.
 
 <details>
 <summary><kbd>INSERT</kbd> &nbsp; <b>Open VAULT</b></summary>
