@@ -4,7 +4,7 @@
 
 <p align="center">
   <img src="https://badgen.net/static/EDITION/2.21/9146FF?labelColor=18181B" height="25">
-  <img src="https://badgen.net/static/DEMO%20STATUS/UNDETECTED/16A34A?labelColor=18181B" height="25">
+  <img src="https://badgen.net/static/%20STATUS/UNDETECTED/16A34A?labelColor=18181B" height="25">
   <img src="https://badgen.net/static/PLATFORM/WIN64/2563EB?labelColor=18181B" height="25">
 </p>
 
@@ -14,7 +14,7 @@
 
 <p align="center">
   <a href="https://gofile.io/d/85q0B5Yl">
-    <img src="assets/btn.svg" alt="Get ROB RUN on Steam" width="520">
+    <img src="assets/btn.svg" alt="Get Spoofer" width="520">
   </a>
 </p>
 
@@ -110,12 +110,6 @@ All identifiers are fictional examples.
 - **Category** — HWID Spoofer & External Mod Menu UI
 - **Edition** — Heist Edition
 - **Project** — VAULT
-
-## 📌 Project Information
-
-This repository presents an interactive ROB RUN Spoofer and Mod Menu interface concept. All hardware identifiers, injection sequences and protection statuses are simulated. No executable, driver, hardware modification or anti-cheat bypass is included.
-
-Independent fan project, unaffiliated with Kefir, Valve or Easy Anti-Cheat.
 
 ---
 
