@@ -14,35 +14,43 @@
   <strong>Device Name • Hardware ID • Profile Preview • Session Status</strong>
 </p>
 
+# 🎯 ROB RUN HWID Spoofer — VAULT Heist Edition
+
+### 🚨 VAULT | Hardware Profiles, Bypass Panel & Mod Menu | Windows PC
+
 ## 🔥 Overview
 
-VAULT is a standalone HWID spoofer UI concept for ROB RUN on Windows. The layout splits the panel into three modules. The viewer lists hardware IDs by device, the comparison view puts two profiles side by side, and the session log records the order in which those profiles appear.
+VAULT is a standalone ROB RUN HWID Spoofer interface concept featuring an integrated loader, hardware profile management, simulated bypass modules and a customizable Mod Menu.
 
-The reason for separate status flags is simple. Two profiles can differ on one device and still match on every other one. Twelve seconds into the sample session, the system ID changes while the drive ID stays the same. A single status light for the whole profile would hide that distinction.
+## 🛡️ Bypass Modules
 
-The trade-off is screen space. Two full-length hardware IDs can push the status flag off the right edge of a narrow panel. VAULT uses short sample IDs to keep each pair on one line. This static preview has no access to your hardware. The download button opens the game's official Steam store page.
+- 🟢 **Steam Bypass** — Steam session status preview.
+- 🟢 **Kefir Bypass** — Account protection status simulation.
+- 🟢 **EAC Bypass** — Easy Anti-Cheat status preview.
+- 🟢 **HWID Spoofer** — Simulated hardware identity replacement.
 
-## 🎯 Modules
+## 💉 Loader & Mod Menu
 
-- 🎯 **HWID Viewer** — Lists the system and drive identifiers in a fixed order so each device occupies the same row in both profiles.
-- ⚙️ **Profile Comparison** — Shows the original value first, the alternate value second and the result at the end of each row.
+- Integrated HWID Spoofer
+- Automatic Mod Menu display after simulated injection
+- Real-time status indicators in the preview
+- Customizable interface
+- Profile management
+- INSERT menu toggle preview
 
 ## 💾 Hardware Profiles
 
-- 🖥️ **System ID** — SYS-28A4 → SYS-28F4 · Changed
-- 💽 **Drive ID** — DRV-61B9 → DRV-61B9 · Unchanged
-
-## ⏱️ Session Log
-
-- ⏱️ **00:00 · Profile A** — The original system and drive IDs serve as the baseline for this session.
-- 🧩 **00:12 · Profile B** — The second profile appears alongside the first, with one change across two devices.
+- System UUID
+- Motherboard Serial
+- Disk Serial
+- BIOS Serial
+- MAC Address
+- Hardware Profile Comparison
 
 ## 🧩 Compatibility & Information
 
-- **Related game** — ROB RUN (Kefir, Steam)
-- **Target platform** — Windows 10 / 11, x64
-- **Category** — Standalone HWID spoofer UI concept
-- **Release status** — Static mockup with sample data. No executable or driver.
-- **Developer affiliation** — Independent project, unaffiliated with Kefir
-
-ROB RUN HWID Spoofer | VAULT Heist Edition | Hardware ID Viewer | Device Profile Comparison | Session Log | Windows 10 and Windows 11
+- **Game** — ROB RUN
+- **Platform** — Windows 10 / 11 x64
+- **Edition** — VAULT Heist Edition
+- **Interface** — External Loader & Mod Menu
+- **Release** — Interactive UI concept with simulated functionality. No actual injection, spoofing or protection bypass.
