@@ -1,6 +1,6 @@
-# 🎯 ROB RUN HWID Spoofer — Standalone UI Preview
+# 🎯 ROB RUN HWID Spoofer — VAULT Heist Edition
 
-### 🚨 VAULT | HWID Viewer, Profiles & Session Log | Windows PC (Steam)
+### 🚨 VAULT | Hardware Profiles, Bypass Panel & Mod Menu | Windows PC
 
 <p align="center">
   <strong>🎯 ROB RUN HWID SPOOFER 🎯</strong>
@@ -13,10 +13,6 @@
 <p align="center">
   <strong>Device Name • Hardware ID • Profile Preview • Session Status</strong>
 </p>
-
-# 🎯 ROB RUN HWID Spoofer — VAULT Heist Edition
-
-### 🚨 VAULT | Hardware Profiles, Bypass Panel & Mod Menu | Windows PC
 
 ## 🔥 Overview
 
