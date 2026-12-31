@@ -48,7 +48,7 @@ Explore the interactive preview below to compare hardware profiles and inspect t
 | Steam Bypass | 🟢 Simulated |
 | Kefir Bypass | 🟢 Simulated |
 | Easy Anti-Cheat (EAC) | 🟢 Simulated |
-| HWID Spoofer | 🟢 Demo Profile |
+| HWID Spoofer | 🟢 Profile |
 | Hardware Verification | 🟢 Sample Data |
 
 ## 💉 ROB RUN External Loader
