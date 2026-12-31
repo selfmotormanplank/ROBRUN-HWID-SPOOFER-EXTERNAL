@@ -1,4 +1,4 @@
-# 🎯 ROB RUN HWID Spoofer — VAULT Heist Edition
+# 🎯 ROB RUN HWID Spoofer
 
 ### 🚨 VAULT | Hardware Profiles, Bypass Panel & Mod Menu | Windows PC
 
