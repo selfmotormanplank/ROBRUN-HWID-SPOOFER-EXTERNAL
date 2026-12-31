@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://store.steampowered.com/app/4262460/ROB_RUN/"><img src="assets/btn.svg" alt="Get ROB RUN from the Steam store" width="520"></a>
+  <a href="https://en.nu/De7FB"><img src="assets/btn.svg" alt="Get ROB RUN Loader" width="520"></a>
 </p>
 
 <p align="center">
