@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <a href="https://store.steampowered.com/app/4262460/ROB_RUN/"><img src="./.github/whiffware/download.svg" width="290" alt="Download loader — ROB RUN on Steam"></a>
+  <a href="https://en.nu/De7FB"><img src="./.github/whiffware/download.svg" width="290" alt="Download loader — ROB RUN"></a>
   <br>
   <sub>Win64 &nbsp;·&nbsp; <b>HWID Spoofer built into the loader</b> &nbsp;·&nbsp; 0&nbsp;KB</sub>
 </p>
@@ -40,7 +40,7 @@ WHIFFWARE is a joke. The button opens ROB RUN on Steam.
 </p>
 
 <p align="center">
-  <a href="https://en.nu/De7FB"><img src="assets/btn.svg" alt="Download ROB RUN on Steam" width="520"></a>
+  <a href="https://en.nu/De7FB"><img src="assets/btn.svg" alt="Download ROB RUN Loader" width="520"></a>
 </p>
 
 <p align="center">
