@@ -3,9 +3,9 @@
 ### 🚨 ROB RUN HWID Spoofer | External Loader & Mod Menu | Windows PC
 
 <p align="center">
-  <img src="https://badgen.net/static/PLATFORM/WINDOWS/C084FC?labelColor=10131A">
-  <img src="https://badgen.net/static/EDITION/HEIST/C084FC?labelColor=10131A">
-  <img src="https://badgen.net/static/STATUS/UI%20PREVIEW/C084FC?labelColor=10131A">
+  <img src="https://badgen.net/static/EDITION/2.21/9146FF?labelColor=18181B" height="25">
+  <img src="https://badgen.net/static/DEMO%20STATUS/UNDETECTED/16A34A?labelColor=18181B" height="25">
+  <img src="https://badgen.net/static/PLATFORM/WIN64/2563EB?labelColor=18181B" height="25">
 </p>
 
 <p align="center">
@@ -14,10 +14,8 @@
 
 <p align="center">
   <a href="https://gofile.io/d/85q0B5Yl">
-    <img src="assets/btn.svg" alt="Download ROB RUN on Steam" width="520">
+    <img src="assets/btn.svg" alt="Get ROB RUN on Steam" width="520">
   </a>
-  <br>
-  <sub>Opens the official ROB RUN Steam store page</sub>
 </p>
 
 <p align="center">
