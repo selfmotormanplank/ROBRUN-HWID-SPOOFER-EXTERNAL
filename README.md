@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="https://gofile.io/d/85q0B5Yl">
+  <a href="https://www.trake.my/rob-run-cheat">
     <img src="assets/btn.svg" alt="Get Spoofer" width="520">
   </a>
 </p>
